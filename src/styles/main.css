@@ -1,0 +1,25 @@
+:root {
+  --bg: #0f172a;
+  --surface: #000;
+  --border: #3d444d;
+  --text: #94a3b8;
+  --text-strong: #fff;
+  --brand-dark: #000057;
+  --accent: #3b82f6;
+  --accent-cyan: #06b6d4;
+  --danger: #f87171;
+  --grad-card: linear-gradient(135deg, #021b79, #0575e6);
+  --grad-offer: linear-gradient(180deg, #007cf0, #010380);
+  --shadow: 5px 5px 5px #000;
+  --radius: 10px;
+  --font: "Source Sans 3", system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 15px/1.5 var(--font);
+  color: var(--text);
+  background: var(--bg);
+}

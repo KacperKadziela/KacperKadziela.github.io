@@ -1,0 +1,21 @@
+.main {
+  display: flex;
+  justify-content: center;
+}
+
+.panel {
+  width: 80%;
+  min-height: calc(100vh - var(--topbar-h, 50px));
+  background: var(--surface);
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+@media (max-width: 700px) {
+  .panel {
+    width: 100%;
+    border-left: none;
+    border-right: none;
+  }
+}

@@ -1,0 +1,136 @@
+.header {
+  position: sticky;
+  top: 0;
+  height: var(--topbar-h, 50px);
+  z-index: 100;
+}
+
+.bar {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--brand-dark);
+}
+
+.title {
+  font-size: clamp(1.2rem, 4vw, 1.9rem);
+  color: var(--text-strong);
+  text-decoration: none;
+  text-align: center;
+}
+
+.iconButton {
+  width: var(--topbar-h);
+  height: var(--topbar-h);
+  padding: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.iconButton:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.iconButton img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.accountWrap {
+  position: relative;
+}
+
+.account {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 16px;
+  background: var(--grad-account);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.profile {
+  width: 64px;
+  height: 64px;
+}
+
+.nameplate {
+  font-size: 20px;
+  color: var(--text-strong);
+}
+
+.accountButton {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  font: inherit;
+  font-size: 14px;
+  text-align: center;
+  text-decoration: none;
+  color: #000;
+  background: lightgray;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+}
+
+.accountButton:hover {
+  background: #fff;
+}
+
+.menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 15%;
+  min-width: 220px;
+  height: calc(100vh - var(--topbar-h, 50px));
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px;
+  overflow-y: auto;
+  background: var(--brand-dark);
+  z-index: 100;
+}
+.menuLink {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  font-size: 14px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--text-strong);
+  border-radius: var(--radius);
+}
+
+.menuLink:hover {
+  background: rgba(255, 255, 255, 0.3);
+  color: #000;
+}
+
+.infoHeader {
+  font-size: 25px;
+  color: var(--text-strong);
+}
+
+.infoContent {
+  margin-top: 5px;
+  font-size: 18px;
+  color: var(--text-strong);
+}
+
+.infoContent strong {
+  color: var(--text-strong);
+}
