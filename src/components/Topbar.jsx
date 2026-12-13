@@ -3,6 +3,8 @@ import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useAuth } from "../auth.jsx";
 import styles from "../styles/Topbar.module.css";
 
+const base = import.meta.env.BASE_URL;
+
 const menuLinks = [
   { to: "/", label: "Strona główna" },
   { to: "/about", label: "O nas" },
@@ -63,7 +65,7 @@ export default function Topbar() {
             setAccountOpen(false);
           }}
         >
-          <img src="/res/menu.png" alt="" />
+          <img src={`${base}/res/menu.png`} alt="" />
         </button>
 
         <Link to="/" className={styles.title}>
@@ -81,7 +83,7 @@ export default function Topbar() {
               setMenuOpen(false);
             }}
           >
-            <img src="/res/account.png" alt="" />
+            <img src={`${base}/res/account.png`} alt="" />
           </button>
 
           {accountOpen && (
