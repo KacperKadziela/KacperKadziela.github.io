@@ -1,0 +1,81 @@
+.title {
+  margin: 10px 0;
+  font-size: 30px;
+  font-weight: normal;
+  text-align: center;
+  color: var(--text-strong);
+}
+
+.offers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 16px;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  flex: 0 1 340px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.main {
+  flex: 1;
+  min-height: 250px;
+  padding: 10px;
+  background: var(--grad-offer);
+  border: 1px solid var(--border);
+}
+
+.header {
+  margin: 0 0 10px;
+  font-size: 30px;
+  font-weight: normal;
+  text-align: center;
+  color: var(--text-strong);
+  text-shadow:
+    -1px 0 #000,
+    0 1px #000,
+    1px 0 #000,
+    0 -1px #000;
+}
+
+.content {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.content li,
+.content b {
+  font-size: 20px;
+  color: var(--text-strong);
+  text-shadow:
+    -1px 0 #000,
+    0 1px #000,
+    1px 0 #000,
+    0 -1px #000;
+}
+
+.button {
+  padding: 8px;
+  font: inherit;
+  font-size: 30px;
+  text-align: center;
+  color: var(--text-strong);
+  background: var(--accent);
+  border: 1px solid var(--border);
+  border-top: none;
+  text-shadow:
+    -1px 0 #000,
+    0 1px #000,
+    1px 0 #000,
+    0 -1px #000;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: rgba(255, 255, 255, 0.3);
+}

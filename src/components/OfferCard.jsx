@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import styles from "../styles/OfferCard.module.css";
 
-export default function OfferCard({ offer, to = "/oferta" }) {
+export default function OfferCard({ offer, to = "/offer" }) {
   return (
     <Link to={to} className={styles.card}>
       <h2 className={styles.header}>{offer.title}</h2>

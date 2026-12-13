@@ -5,8 +5,8 @@ import styles from "../styles/Topbar.module.css";
 
 const menuLinks = [
   { to: "/", label: "Strona główna" },
-  { to: "/onas", label: "O nas" },
-  { to: "/oferta", label: "Oferta" },
+  { to: "/about", label: "O nas" },
+  { to: "/offer", label: "Oferta" },
   { to: "/privacypolicy", label: "Polityka prywatności" },
   { to: "/tos", label: "Zasady użytkowania" },
 ];

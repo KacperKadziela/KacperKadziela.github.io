@@ -1,0 +1,45 @@
+.wrap {
+  display: flex;
+  justify-content: center;
+  min-height: calc(100vh - var(--topbar-h, 50px));
+}
+
+.page {
+  width: 60%;
+  min-width: 0;
+  padding: 16px 28px 32px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: -5px 0 5px #000;
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--text-strong);
+}
+
+.title {
+  margin: 5px 0 16px;
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--text-strong);
+}
+
+.page p,
+.page li,
+.page b {
+  font-size: inherit;
+  color: var(--text-strong);
+}
+
+.page li {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 900px) {
+  .page {
+    width: 100%;
+    border-left: none;
+    border-right: none;
+    font-size: 18px;
+  }
+}

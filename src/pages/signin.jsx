@@ -12,7 +12,7 @@ export default function SignInPage() {
     const [error, setError] = useState("");
     const [submitting, setSubmitting] = useState(false);
 
-    if (user) return <Navigate to="/panel" replace />;
+    if (user) return <Navigate to="/dashboard" replace />;
 
   async function handleSubmit(e) {
     e.preventDefault();
