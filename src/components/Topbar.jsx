@@ -90,7 +90,7 @@ export default function Topbar() {
               {user && <div className={styles.nameplate}>Witaj {user}</div>}
               {user ? (
                 <>
-                  <Link to="/panel" className={styles.accountButton}>
+                  <Link to="/dashboard" className={styles.accountButton}>
                     Moje konto
                   </Link>
                   <button
