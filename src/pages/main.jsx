@@ -3,7 +3,7 @@ import OfferCard from "../components/OfferCard.jsx";
 import { offers } from "../data/offers.js";
 import styles from "../styles/mainOffer.module.css";
 
-const slides = ["../assets/slide1.jpg", "../assets/slide2.jpg", "../assets/slide3.jpg"];
+const slides = ["/res/slide1.jpg", "/res/slide2.jpg", "/res/slide3.jpg"];
 
 export function Home() {
   return (

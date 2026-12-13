@@ -8,6 +8,8 @@ const PORT = process.env.PORT||5000;
 
 app.use(express.json());
 
+app.use('')
+
 const dist = path.join(__dirname, '../dist');
 app.use(express.static(dist));
 app.use((req, res) => {

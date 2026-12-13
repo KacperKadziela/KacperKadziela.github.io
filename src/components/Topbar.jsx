@@ -15,7 +15,7 @@ export default function Topbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [accountOpen, setAccountOpen] = useState(false);
   const rootRef = useRef(null);
-  //const { user, logout } = useAuth();
+  const { user, logout } = useAuth();
   const navigate = useNavigate();
   const { pathname } = useLocation();
 
@@ -70,7 +70,7 @@ export default function Topbar() {
           Online Hosting
         </Link>
 
-        {/* <div className={styles.accountWrap}>
+        { <div className={styles.accountWrap}>
           <button
             type="button"
             className={styles.iconButton}
@@ -103,17 +103,17 @@ export default function Topbar() {
                 </>
               ) : (
                 <>
-                  <Link to="/register" className={styles.accountButton}>
+                  <Link to="/signup" className={styles.accountButton}>
                     Zarejestruj się
                   </Link>
-                  <Link to="/login" className={styles.accountButton}>
+                  <Link to="/signin" className={styles.accountButton}>
                     Zaloguj się
                   </Link>
                 </>
               )}
             </div>
           )}
-        </div> */}
+        </div>}
       </div>
 
       {menuOpen && (
