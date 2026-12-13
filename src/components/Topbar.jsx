@@ -65,7 +65,7 @@ export default function Topbar() {
             setAccountOpen(false);
           }}
         >
-          <img src={`${base}/res/menu.png`} alt="" />
+          <img src="/res/menu.png" alt="" />
         </button>
 
         <Link to="/" className={styles.title}>
@@ -83,7 +83,7 @@ export default function Topbar() {
               setMenuOpen(false);
             }}
           >
-            <img src={`${base}/res/account.png`} alt="" />
+            <img src="/res/account.png" alt="" />
           </button>
 
           {accountOpen && (
